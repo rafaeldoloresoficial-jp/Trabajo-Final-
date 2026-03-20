@@ -1,0 +1,6 @@
+@APInueva_autenticacion_mediante_JSON_Web_Tokens_HostAddress = http://localhost:5207
+
+GET {{APInueva_autenticacion_mediante_JSON_Web_Tokens_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
